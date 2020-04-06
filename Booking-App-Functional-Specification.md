@@ -2,25 +2,27 @@ From the requirement and discussions about the overall architectue of the applic
 
 Entities
 ## The club
-Name
-Address (1-5)
-email address
-Contact number
+* Name
+* Address (1-5)
+* email address
+* Contact number
 
 ## Court
-Number
-Type
+* Number
+* Type
 
 ## Booking
-Start
-Finish
+* Start
+* Finish
+* Date
+* singles/ doubles
 
 ## User
-Name
-password
-Email Address
-Contact Number
-Member Number
+* Name
+* password
+* Email Address
+* Contact Number
+* Member Number
 
 
 
