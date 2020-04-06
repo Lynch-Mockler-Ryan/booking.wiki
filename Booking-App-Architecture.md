@@ -35,5 +35,5 @@ Tutorial on Deploying Spring Boot on AWS [Spring Boot on AWS](https://examples.j
 * Azure
 * etc.
 
-#Support tools
+# Support tools
 * [Codepen](https://codepen.io/gaearon/pen/zKRGpo) For testing out react
