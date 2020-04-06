@@ -5,6 +5,7 @@ In general I think we're looking to provide a back end that serves data to as ma
 # UI
 * Angular
 * JSP
+* React [React Homepage](https://reactjs.org/)
 * Other
 
 # Business layer
@@ -29,7 +30,10 @@ Deployment
 * single page webapp
 * mobile/ device app
 * AWS
+Tutorial on Deploying Spring Boot on AWS [Spring Boot on AWS](https://examples.javacodegeeks.com/deploying-a-spring-boot-application-on-aws/)
+
 * Azure
 * etc.
 
-
+#Support tools
+* [Codepen](https://codepen.io/gaearon/pen/zKRGpo) For testing out react
