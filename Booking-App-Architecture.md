@@ -1,5 +1,6 @@
-Architecture
-We'll gather here information relating to the technologies available to inform our architecture decisions
+We'll gather here information relating to the technologies available to inform our architecture decisions.
+
+In general I think we're looking to provide a back end that serves data to as many front end solutions that makes sense, web/ mobile etc.
 
 # UI
 * Angular
