@@ -1,0 +1,1 @@
+This page covers the review of current frontend frameworks widely used in web app development
