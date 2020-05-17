@@ -26,9 +26,17 @@ If the user name and password are valid the login is successful
 # Create a Booking
 The user logs in
 navigate to the booking page
-select a court
+ I there someway we can show court availability? Or shall we just have a dropdown of available courts? This would mean user selecting date and time first.
+
+I.e. 
+1. Chose date Time,
+2. Select from list of available coursts.
+ 
 select date
 select a time slot
+select courst
+
+we could show a dropdown of available courts≈
 
 If the time slot on the chosen date is available the bookig is recorded
 
