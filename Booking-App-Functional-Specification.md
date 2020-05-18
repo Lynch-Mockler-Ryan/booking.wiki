@@ -26,11 +26,13 @@ If the user name and password are valid the login is successful
 # Create a Booking
 The user logs in
 navigate to the booking page
- I there someway we can show court availability? Or shall we just have a dropdown of available courts? This would mean user selecting date and time first.
+ Is there someway we can show court availability? Or shall we just have a dropdown of available courts? This would mean user selecting date and time first.
 
 I.e. 
 1. Chose date Time,
-2. Select from list of available coursts.
+2. Select from list of available coursts => 
+need a service method getAvailableCourts(Date requestedTime)
+returns a list of courts, this can be used to build a dropdown on booking form
  
 select date
 select a time slot
